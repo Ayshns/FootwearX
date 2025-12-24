@@ -1,0 +1,141 @@
+.category-bar {
+  background: #f9f9f9;
+  border-bottom: 1px solid #eee;
+}
+
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.category-btn {
+  background: none;
+  border: 2px solid #000;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.category-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+.category-btn.active {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #6b512f;
+}
+.hero .carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4); /* Dark overlay */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.slide-btn {
+  background: linear-gradient(135deg, #89CFF0, #FFB6C1);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.slide-btn :hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.features-section {
+  background: linear-gradient(120deg, #fff6f6, #f0f8ff);
+}
+
+.feature-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: #fff;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.feature-card i {
+  transition: transform 0.3s;
+}
+
+.feature-card:hover i {
+  transform: scale(1.2);
+}
+
+/* Outline style login/signup buttons */
+.btn-outline-auth {
+  color: #fff;
+  border: 1.5px solid #fff;
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn-outline-auth:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+.addCart{
+    background: #FFB6C1;
+    border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.addCart :hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+.btn-outline-auth {
+  color: #fff;
+  border: 1.5px solid #fff;
+  padding: 6px 14px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn-outline-auth:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-2px);
+}
+.text-danger { 
+  font-size: 0.875rem;
+  min-height: 1.1rem;
+  display: block;
+  margin-top: .25rem;
+}
